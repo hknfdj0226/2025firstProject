@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+此檔案由您的 Web 專案發佈/封裝處理序使用。您可以藉由編輯此 MSBuild 檔案，
+自訂此處理序的行為。若要深入了解，請前往 https://go.microsoft.com/fwlink/?LinkID=208121。 
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <History>True|2025-01-07T18:26:27.4066978Z||;True|2025-01-08T02:24:37.3627342+08:00||;True|2025-01-07T20:54:29.4832624+08:00||;True|2025-01-07T20:49:17.7433661+08:00||;True|2025-01-07T20:30:58.3480146+08:00||;True|2025-01-07T19:56:54.2791030+08:00||;True|2025-01-07T19:53:40.1335445+08:00||;True|2025-01-07T19:32:20.8945442+08:00||;False|2025-01-07T19:28:03.6136890+08:00||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+</Project>
